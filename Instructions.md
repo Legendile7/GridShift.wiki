@@ -1,5 +1,5 @@
 # **Welcome to the GridShift wiki!**
-
+![GridShift](https://i.ibb.co/NZhLQMM/Grid-Shift.png)
 This program is a cryptographic encryption algorithm that converts a message into ciphertext with a key.
 ## After running the program...
 
