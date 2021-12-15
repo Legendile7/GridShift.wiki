@@ -2,8 +2,12 @@
 ![GridShift](https://i.ibb.co/NZhLQMM/Grid-Shift.png)
 This program is a cryptographic encryption algorithm that converts a message into ciphertext with a key.
 
-
+### Instructions
 Instructions coming soon. In the meantime, run the program and type help.
+
+
+### Experience
+For the best experience, set Windows Terminal as your default shell and then launch the program. Alternatively, you can open up Windows Terminal and launch the program from there.
 
 
 ### IMPORTANT
